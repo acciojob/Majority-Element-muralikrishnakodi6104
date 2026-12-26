@@ -1,5 +1,6 @@
 let x = [2,1,2]
 let count = 0
+
 for(let i=0;i<x.length;i++){
 	count = count + 1
 }
@@ -7,7 +8,8 @@ for(let i=0;i<x.length;i++){
 let s = Math.floor(x.length/2);
 let z = x.length;
 
-if(z>s){
+if(z>s)
+{
 	return z;
 }
 else{
