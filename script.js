@@ -5,8 +5,12 @@ for(let i=0;i<x.length;i++){
 }
 
 let s = Math.floor(x.length/2);
+let z = x.length;
 
-if(x>s){
-	return x;
+if(z>s){
+	return z;
+}
+else{
+	return s;
 }
 
