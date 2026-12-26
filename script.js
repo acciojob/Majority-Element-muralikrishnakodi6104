@@ -1,4 +1,3 @@
-//your code here
 let x = [2,1,2]
 let count = 0
 for(let i=0;i<x.length;i++){
@@ -7,4 +6,6 @@ for(let i=0;i<x.length;i++){
 
 let s = floor(count/2);
 
-return s
+if(s>1){
+	return s
+}
