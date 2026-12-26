@@ -9,3 +9,6 @@ let s = Math.floor(x.length/2);
 if(count>s){
 	return count;
 }
+else{
+	return s;
+}
