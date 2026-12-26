@@ -1,18 +1,22 @@
-let x = [2,1,2]
-let count = 0
+function majorityElement(x) {
 
-for(let i=0;i<x.length;i++){
-	count = count + 1
+    for (let i = 0; i < x.length; i++) {
+
+        let count = 0;
+
+        for (let j = 0; j < x.length; j++) {
+
+            if (x[i] === x[j]) {
+                count++;
+            }
+        }
+
+        if (count>Math.floor(x.length/2)) {
+            return x[i];
+        }
+    }
+
+    return -1;
 }
 
- let s = Math.floor(count/2);
-let z = x.length;
-
-if(z>s)
-{
-	return z;
-}
-else{
-	return count;
-}
-
+console.log(majorityElement([2,1,2]));
