@@ -6,6 +6,6 @@ let count = 0
 
 let s = Math.floor(x.length/2);
 
-if(s>1){
+if(x.length>s){
 	return s
 }
