@@ -7,5 +7,5 @@ for(let i=0;i<x.length;i++){
 let s = Math.floor(x.length/2);
 
 if(count>s){
-	return s
+	return count
 }
