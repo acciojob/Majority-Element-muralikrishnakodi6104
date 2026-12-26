@@ -7,8 +7,6 @@ for(let i=0;i<x.length;i++){
 let s = Math.floor(x.length/2);
 
 if(x.length>s){
-	return x.length;
-}
-else{
 	return s;
 }
+
